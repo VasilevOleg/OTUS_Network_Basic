@@ -186,8 +186,20 @@ FastEthernet0/6 is up, line protocol is up (connected)</code></pre>
     Выполните одну из следующих команд, чтобы изучить содержимое флеш-каталога.<br>
     <pre><code>Switch# show flash 
 Switch# dir flash:</code></pre>
-    В конце имени файла указано расширение, например <code>.bin</code>. Каталоги не имеют расширения файла.<br>
-    Какое имя присвоено образу Cisco IOS?
+      В конце имени файла указано расширение, например <code>.bin</code>. Каталоги не имеют расширения файла.<br>
+      Какое имя присвоено образу Cisco IOS?
+    <blockquote>
+
+```
+Switch#show flash 
+Directory of flash:/
+
+    1  -rw-     4670455           <no date>  2960-lanbasek9-mz.150-2.SE4.bin
+
+64016384 bytes total (59345929 bytes free)
+```
+Образу Cisco IOS присвоено имя <code>2960-lanbasek9-mz.150-2.SE4.bin</code>
+    </blockquote>
   </li>
 </ol>
 
