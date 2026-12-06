@@ -1,5 +1,6 @@
 # Лабораторная работа. Базовая настройка коммутатора.
 [Часть 1. Создание сети и проверка настроек коммутатора по умолчанию](https://github.com/VasilevOleg/OTUS_Network_Basic/blob/main/homework_01/README.md#%D1%88%D0%B0%D0%B3-1-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%B5%D1%82%D1%8C-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8)
+
 [Шаг 1. Создайте сеть согласно топологии.](https://github.com/VasilevOleg/OTUS_Network_Basic/blob/main/homework_01/README.md#%D1%88%D0%B0%D0%B3-1-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%B5%D1%82%D1%8C-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8)
 
 ## Часть 1. Создание сети и проверка настроек коммутатора по умолчанию
