@@ -162,6 +162,11 @@ Internet protocol processing disabled</code></pre>
     <b>Изучите сведения о версии ОС Cisco IOS на коммутаторе.</b><br>
     Под управлением какой версии ОС Cisco IOS работает коммутатор?<br>
     Как называется файл образа системы?
+    <blockquote>
+      При помощи команды <code>show version</code> получены данные:
+      <pre><code>Version 15.0(2)SE4
+System image file is "flash:c2960-lanbasek9-mz.150-2.SE4.bin"</code></pre>
+    </blockquote>
   </li>
   
   <li>
