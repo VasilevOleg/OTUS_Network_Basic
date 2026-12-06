@@ -150,7 +150,7 @@ Vlan1 is administratively down, line protocol is down
     <b>Подсоедините кабель Ethernet компьютера PC-A к порту 6 на коммутаторе и изучите IP-свойства интерфейса SVI сети VLAN 1. Дождитесь согласования параметров скорости и дуплекса между коммутатором и ПК.</b><br>
     Какие выходные данные вы видите?
     <blockquote>
-      <img src="files/12f_FE06.png" alt="Топология подключения PC-A к порту Fa0/6">
+      <img src="files/12f_Fa06.png" alt="Топология подключения PC-A к порту Fa0/6">
       <pre><code>Switch#show ip interface vlan 1
 Vlan1 is administratively down, line protocol is down
 Internet protocol processing disabled</code></pre>
