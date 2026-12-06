@@ -89,6 +89,7 @@
   <li>
     <b>Изучите текущий файл running configuration.</b><br>
     Сколько интерфейсов FastEthernet имеется на коммутаторе 2960?<br>
+    <blockquote>24 интерфейса (перечислены от interface FastEthernet0/1 до interface FastEthernet0/24)</blockquote>
     Сколько интерфейсов Gigabit Ethernet имеется на коммутаторе 2960?<br>
     Каков диапазон значений, отображаемых в vty-линиях?
   </li>
