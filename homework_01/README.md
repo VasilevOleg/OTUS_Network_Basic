@@ -91,7 +91,11 @@
     Сколько интерфейсов FastEthernet имеется на коммутаторе 2960?<br>
     <blockquote>24 интерфейса (перечислены от interface FastEthernet0/1 до interface FastEthernet0/24)</blockquote>
     Сколько интерфейсов Gigabit Ethernet имеется на коммутаторе 2960?<br>
+    <blockquote>2 интерфейса (interface GigabitEthernet0/1 и interface GigabitEthernet0/2)</blockquote>
     Каков диапазон значений, отображаемых в vty-линиях?
+    <blockquote>Два диапазона, 16 виртуальных терминальных линий:
+    <pre><code>line vty 0 4
+line vty 5 15</code></pre></blockquote>
   </li>
   <li>
     <b>Изучите файл загрузочной конфигурации (startup configuration), который содержится в энергонезависимом ОЗУ (NVRAM).</b><br>
