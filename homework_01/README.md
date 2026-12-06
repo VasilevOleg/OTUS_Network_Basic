@@ -140,18 +140,26 @@ Vlan1 is administratively down, line protocol is down
   <li>
     <b>Изучите IP-свойства интерфейса SVI сети VLAN 1.</b><br>
     Какие выходные данные вы видите?
-    <blockquote><pre><code></code>Switch#show ip interface vlan 1
+    <blockquote><pre><code>Switch#show ip interface vlan 1
 Vlan1 is administratively down, line protocol is down
-  Internet protocol processing disabled</pre>
+  Internet protocol processing disabled</code></pre>
     Интерфейс VLAN 1 административно выключен и маршрутизация на нем не активна</blockquote>
   </li>
-  <li>
+  
+<li>
     <b>Подсоедините кабель Ethernet компьютера PC-A к порту 6 на коммутаторе и изучите IP-свойства интерфейса SVI сети VLAN 1. Дождитесь согласования параметров скорости и дуплекса между коммутатором и ПК.</b><br>
     Какие выходные данные вы видите?
+    <blockquote>
+      <img src="files/12f_FE06.png" alt="Топология подключения PC-A к порту Fa0/6">
+      <pre><code>Switch#show ip interface vlan 1
+Vlan1 is administratively down, line protocol is down
+Internet protocol processing disabled</code></pre>
+      Виртуальный интерфейс управления SVI VLAN1 находится в состоянии административного отключения, пока интерфейс не будет принудительно включен командой <code>no shutdown</code>, он остается в статусе <code>administratively down</code>.
+    </blockquote>
   </li>
   
   <li>
-    <b>Изучите сведения о версии ОС Cisco IOS на коммутаторе.</b>
+    <b>Изучите сведения о версии ОС Cisco IOS на коммутаторе.</b><br>
     Под управлением какой версии ОС Cisco IOS работает коммутатор?<br>
     Как называется файл образа системы?
   </li>
