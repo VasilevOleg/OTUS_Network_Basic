@@ -123,10 +123,8 @@
   <li>
     <b>Изучите флеш-память.</b><br>
     Выполните одну из следующих команд, чтобы изучить содержимое флеш-каталога.<br>
-    <pre><code>
-      Switch# show flash 
-      Switch# dir flash: 
-    </code></pre>
+    <pre><code>Switch# show flash 
+Switch# dir flash:</code></pre>
     В конце имени файла указано расширение, например <code>.bin</code>. Каталоги не имеют расширения файла.<br>
     Какое имя присвоено образу Cisco IOS?
   </li>
