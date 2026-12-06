@@ -86,6 +86,7 @@
     <p>Обратите внимание, что измененная в конфигурации строка будет отражать привилегированный режим EXEC.</p>
     <p>Убедитесь, что на коммутаторе находится пустой файл конфигурации по умолчанию, с помощью команды <code>show running-config</code> привилегированного режима EXEC. Если конфигурационный файл был предварительно сохранен, его нужно удалить. В зависимости от модели коммутатора и версии IOS ваша конфигурация может слегка отличаться. Тем не менее, настроенных паролей или IP-адресов в конфигурации быть не должно. Выполните очистку настроек и перезагрузите коммутатор, если ваш коммутатор имеет настройки, отличные от настроек по умолчанию.</p>
   </li>
+  
   <li>
     <b>Изучите текущий файл running configuration.</b><br>
     Сколько интерфейсов FastEthernet имеется на коммутаторе 2960?<br>
@@ -97,6 +98,7 @@
     <pre><code>line vty 0 4
 line vty 5 15</code></pre></blockquote>
   </li>
+  
   <li>
     <b>Изучите файл загрузочной конфигурации (startup configuration), который содержится в энергонезависимом ОЗУ (NVRAM).</b><br>
     Почему появляется это сообщение?
@@ -104,6 +106,7 @@ line vty 5 15</code></pre></blockquote>
 startup-config is not present</code></pre>
     Это стандартное состояние для нового устройства, когда конфигурация еще ни разу не сохранялась</blockquote>
   </li>
+  
   <li>
     <b>Изучите характеристики SVI для VLAN 1.</b><br>
     Назначен ли IP-адрес сети VLAN 1?<br>
@@ -128,32 +131,38 @@ Vlan1 is administratively down, line protocol is down
      0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
      563859 packets output, 0 bytes, 0 underruns
      0 output errors, 23 interface resets
-     0 output buffer failures, 0 output buffers swapped out
-
-Switch#</code></pre>
+     0 output buffer failures, 0 output buffers swapped out</code></pre>
     IP-адрес сети VLAN 1 не назначен.<br>
     Интерфейс выключен:
     <pre><code>Vlan1 is administratively down, line protocol is down</code></pre></blockquote>
   </li>
+  
   <li>
     <b>Изучите IP-свойства интерфейса SVI сети VLAN 1.</b><br>
     Какие выходные данные вы видите?
+    <blockquote><pre><code></code>Switch#show ip interface vlan 1
+Vlan1 is administratively down, line protocol is down
+  Internet protocol processing disabled</pre>
+    Интерфейс VLAN 1 административно выключен и маршрутизация на нем не активна</blockquote>
   </li>
   <li>
     <b>Подсоедините кабель Ethernet компьютера PC-A к порту 6 на коммутаторе и изучите IP-свойства интерфейса SVI сети VLAN 1. Дождитесь согласования параметров скорости и дуплекса между коммутатором и ПК.</b><br>
     Какие выходные данные вы видите?
   </li>
+  
   <li>
     <b>Изучите сведения о версии ОС Cisco IOS на коммутаторе.</b>
     Под управлением какой версии ОС Cisco IOS работает коммутатор?<br>
     Как называется файл образа системы?
   </li>
+  
   <li>
     <b>Изучите свойства по умолчанию интерфейса FastEthernet, который используется компьютером PC-A.</b><br>
     <pre><code>Switch# show interface f0/6</code></pre>
     Интерфейс включен или выключен?<br>
     Что нужно сделать, чтобы включить интерфейс?
   </li>
+  
   <li>
     <b>Изучите флеш-память.</b><br>
     Выполните одну из следующих команд, чтобы изучить содержимое флеш-каталога.<br>
