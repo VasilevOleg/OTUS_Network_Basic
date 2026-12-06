@@ -118,3 +118,89 @@
     Какое имя присвоено образу Cisco IOS?
   </li>
 </ol>
+
+---
+
+## Часть 2. Настройка базовых параметров сетевых устройств
+Во второй части необходимо будет настроить основные параметры коммутатора и компьютера.
+
+### Шаг 1. Настройте базовые параметры коммутатора.
+<ol type="a">
+  <li>
+  </li>
+  <li>
+  </li>
+  <li>
+  </li>
+  <li>
+  </li>
+</ol>
+
+### Шаг 2. Настройте IP-адрес на компьютере PC-A.
+Назначьте компьютеру IP-адрес и маску подсети в соответствии с таблицей адресации.
+
+---
+
+## Часть 3. Проверка сетевых подключений
+В третьей части лабораторной работы вам предстоит проверить и задокументировать конфигурацию коммутатора, протестировать сквозное соединение между компьютером PC-A и коммутатором S1, а также протестировать возможность удаленного управления коммутатором.
+
+### Шаг 1. Отобразите конфигурацию коммутатора.
+Используйте консольное подключение на компьютере PC-A для отображения и проверки конфигурации коммутатора. Команда show run позволяет постранично отобразить всю текущую конфигурацию. Для пролистывания используйте клавишу пробела.
+
+Пример конфигурации приведен ниже. Параметры, которые вы настроили, выделены желтым. Другие параметры конфигурации — значения IOS по умолчанию.
+```
+S1# show run
+Building configuration...
+
+Current configuration : 2206 bytes
+!
+version 15.2
+no service pad
+service timestamps debug datetime msec
+service timestamps log datetime msec
+service password-encryption
+!
+hostname S1
+!
+boot-start-marker
+boot-end-marker
+!
+enable secret 5 $1$mtvC$6NC.1VKr3p6bj7YGE.jNg0
+!
+no aaa new-model
+system mtu routing 1500 
+!
+!
+no ip domain-lookup
+!
+<output omitted>
+!
+interface FastEthernet0/24
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ ip address 192.168.1.2 255.255.255.0
+!
+ip http server
+ip http secure-server
+!
+banner motd ^C
+Unauthorized access is strictly prohibited. ^C
+!
+line con 0
+ password 7 00071A150754
+ logging synchronous
+ login
+line vty 0 4
+ password 7 121A0C041104
+ login
+line vty 5 15
+ password 7 121A0C041104
+ login
+!
+end
+```
+
