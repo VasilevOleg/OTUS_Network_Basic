@@ -252,7 +252,7 @@ S1(config-line)# logging synchronous
 Используйте консольное подключение на компьютере PC-A для отображения и проверки конфигурации коммутатора. Команда show run позволяет постранично отобразить всю текущую конфигурацию. Для пролистывания используйте клавишу пробела.
 
 Пример конфигурации приведен ниже. Параметры, которые вы настроили, выделены желтым. Другие параметры конфигурации — значения IOS по умолчанию.
-```
+<pre>
 S1# show run
 Building configuration...
 
@@ -262,22 +262,22 @@ version 15.2
 no service pad
 service timestamps debug datetime msec
 service timestamps log datetime msec
-service password-encryption
+<mark>service password-encryption</mark>
 !
-hostname S1
+<mark>hostname S1</mark>
 !
 boot-start-marker
 boot-end-marker
 !
-enable secret 5 $1$mtvC$6NC.1VKr3p6bj7YGE.jNg0
+<mark>enable secret 5 $1$mtvC$6NC.1VKr3p6bj7YGE.jNg0</mark>
 !
 no aaa new-model
 system mtu routing 1500 
 !
 !
-no ip domain-lookup
+<mark>no ip domain-lookup</mark>
 !
-<output omitted>
+&lt;output omitted&gt;
 !
 interface FastEthernet0/24
 !
@@ -285,28 +285,28 @@ interface GigabitEthernet0/1
 !
 interface GigabitEthernet0/2
 !
-interface Vlan1
- ip address 192.168.1.2 255.255.255.0
+<mark>interface Vlan1
+ ip address 192.168.1.2 255.255.255.0</mark>
 !
 ip http server
 ip http secure-server
 !
-banner motd ^C
-Unauthorized access is strictly prohibited. ^C
+<mark>banner motd ^C
+Unauthorized access is strictly prohibited. ^C</mark>
 !
 line con 0
- password 7 00071A150754
+ <mark>password 7 00071A150754
  logging synchronous
- login
+ login</mark>
 line vty 0 4
- password 7 121A0C041104
- login
+ <mark>password 7 121A0C041104
+ login</mark>
 line vty 5 15
- password 7 121A0C041104
- login
+ <mark>password 7 121A0C041104
+ login</mark>
 !
 end
-```
+</pre>
 
 ### Шаг 2. Протестируйте сквозное соединение, отправив эхо-запрос.
 1. В командной строке компьютера PC-A с помощью утилиты ping проверьте связь сначала с адресом PC-A.
