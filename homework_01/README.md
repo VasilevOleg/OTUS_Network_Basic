@@ -174,6 +174,11 @@ System image file is "flash:c2960-lanbasek9-mz.150-2.SE4.bin"</code></pre>
     <pre><code>Switch# show interface f0/6</code></pre>
     Интерфейс включен или выключен?<br>
     Что нужно сделать, чтобы включить интерфейс?
+    <blockquote>
+      <pre><code>Switch#show interface f0/6
+FastEthernet0/6 is up, line protocol is up (connected)</code></pre>
+      Интерфейс включен. Для активации интерфейса достаточно подключить кабель к PC. Если бы порт был принудительно отключен командой <code>shutdown</code>, для его включения потребовалось бы перейти в режим настройки интерфейса <code>interface f0/6</code> и выполнить команду <code>no shutdown</code>.
+    </blockquote>
   </li>
   
   <li>
