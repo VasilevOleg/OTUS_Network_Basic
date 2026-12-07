@@ -263,7 +263,7 @@ S1(config-if)#
 Проверка:
 
 ```
-S1#show ip interface brief
+S1#show ip interface brief | include Interface|Vlan1
 Interface              IP-Address      OK? Method Status                Protocol 
 Vlan1                  192.168.1.2     YES manual up                    up
 ```
