@@ -277,9 +277,36 @@ Vlan1                  192.168.1.2     YES manual up                    up
 S1(config)# line con 0
 S1(config-line)# logging synchronous
 ```
+<blockquote>
+Выполнено:
+
+```
+S1#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+S1(config)#line console 0
+S1(config-line)#password cisco
+S1(config-line)#login
+S1(config-line)#logging synchronous
+S1(config-line)#
+```
+</blockquote> 
   </li>
+  
   <li>
-    Настройте каналы виртуального соединения для удаленного управления (vty), чтобы коммутатор разрешил доступ через Telnet. Если не настроить пароль VTY, будет невозможно подключиться к коммутатору по протоколу Telnet.<br>
+    Настройте каналы виртуального соединения для удаленного управления (vty), чтобы коммутатор разрешил доступ через Telnet. Если не настроить пароль VTY, будет невозможно подключиться к коммутатору по протоколу Telnet.
+<blockquote>
+Выполнено:
+
+```
+S1(config-line)#line vty 0 4
+S1(config-line)#password cisco
+S1(config-line)#login
+S1(config-line)#transport input telnet
+S1(config-line)#exit
+S1(config)#service password-encryption
+S1(config)#
+```
+</blockquote>
     Для чего нужна команда <code>login</code>?
   </li>
 </ol>
