@@ -417,6 +417,7 @@ end
 </table>
 
 <blockquote>
+  Выгрузка текущей конфигурации коммутатора командой <code>show run</code>
 <table>
   <tr>
     <td>
