@@ -598,6 +598,33 @@ C:\>
 4. Сохраните конфигурацию.
 5. Чтобы завершить сеанс Telnet, введите `exit`.
 
+<blockquote>
+<img src="files/3_3_remote_control.png" alt="Remote control">
+
+```
+C:\> telnet 192.168.1.2
+Trying 192.168.1.2 ...Open
+*******************************
+*   AUTHORIZED ACCESS ONLY!   *
+*******************************
+
+
+User Access Verification
+
+Password: 
+S1>enable
+Password: 
+S1#copy running-config startup-config
+Destination filename [startup-config]? 
+Building configuration...
+[OK]
+S1#exit
+
+[Connection to 192.168.1.2 closed by foreign host]
+C:\>
+```
+</blockquote>
+
 ## Вопросы для повторения
 1. Зачем необходимо настраивать пароль VTY для коммутатора?
 2. Что нужно сделать, чтобы пароли не отправлялись в незашифрованном виде?
