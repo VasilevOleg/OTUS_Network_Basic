@@ -542,10 +542,52 @@ S1#
 ```
 C:\> ping 192.168.1.10
 ```
+<blockquote>
+  
+```
+C:\>ping 192.168.1.10
+
+Pinging 192.168.1.10 with 32 bytes of data:
+
+Reply from 192.168.1.10: bytes=32 time=4ms TTL=128
+Reply from 192.168.1.10: bytes=32 time=3ms TTL=128
+Reply from 192.168.1.10: bytes=32 time=3ms TTL=128
+Reply from 192.168.1.10: bytes=32 time=3ms TTL=128
+
+Ping statistics for 192.168.1.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 4ms, Average = 3ms
+
+C:\>
+```
+</blockquote>
+
 2. Из командной строки компьютера PC-A отправьте эхо-запрос на административный адрес интерфейса SVI коммутатора S1.
 ```
 C:\> ping 192.168.1.2
 ```
+<blockquote>
+  
+```
+C:\>ping 192.168.1.2
+
+Pinging 192.168.1.2 with 32 bytes of data:
+
+Reply from 192.168.1.2: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.2: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.2: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.2: bytes=32 time<1ms TTL=255
+
+Ping statistics for 192.168.1.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\>
+```
+</blockquote>
+
 Если эхо-запрос не удается, найдите и устраните неполадки базовых настроек устройства. Проверьте как физические кабели, так и логическую адресацию.
 
 ### Шаг 3. Проверьте удаленное управление коммутатором S1.
