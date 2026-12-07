@@ -222,7 +222,6 @@ banner motd #
 Unauthorized access is strictly prohibited. #
 ```
 <blockquote>
-Выполнено:
 
 ```
 Switch#configure terminal
@@ -244,7 +243,6 @@ Enter TEXT message. End with the character '#'.
     Назначьте IP-адрес интерфейсу SVI на коммутаторе. Благодаря этому вы получите возможность удаленного управления коммутатором.<br>
     Прежде чем вы сможете управлять коммутатором S1 удаленно с компьютера PC-A, коммутатору нужно назначить IP-адрес. Согласно конфигурации по умолчанию коммутатором можно управлять через VLAN 1.
 <blockquote>
-Выполнено:
 
 ```
 S1#configure terminal
@@ -278,7 +276,6 @@ S1(config)# line con 0
 S1(config-line)# logging synchronous
 ```
 <blockquote>
-Выполнено:
 
 ```
 S1#configure terminal
@@ -295,7 +292,6 @@ S1(config-line)#
   <li>
     Настройте каналы виртуального соединения для удаленного управления (vty), чтобы коммутатор разрешил доступ через Telnet. Если не настроить пароль VTY, будет невозможно подключиться к коммутатору по протоколу Telnet.
 <blockquote>
-Выполнено:
 
 ```
 S1(config-line)#line vty 0 4
