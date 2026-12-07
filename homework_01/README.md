@@ -351,12 +351,15 @@ C:\>
 
 Пример конфигурации приведен ниже. Параметры, которые вы настроили, выделены желтым. Другие параметры конфигурации — значения IOS по умолчанию.
 
-<details>
-<summary>Спойлер: Пример конфигурации</summary>
+<table>
+  <tr>
+    <td>
+      <details>
+        <summary><b>Спойлер: Пример конфигурации</b></summary>
 <pre>
 S1# show run
 Building configuration...
-
+ 
 Current configuration : 2206 bytes
 !
 version 15.2
@@ -408,7 +411,129 @@ line vty 5 15
 !
 end
 </pre>
+      </details>
+    </td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <td>
+      <details>
+        <summary><b>Спойлер: Текущая конфигурация</b></summary>
+        
+```
+S1#show run
+Building configuration...
+ 
+Current configuration : 1368 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+!
+hostname S1
+!
+enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1
+!
+!
+!
+no ip domain-lookup
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+!
+interface FastEthernet0/2
+!
+interface FastEthernet0/3
+!
+interface FastEthernet0/4
+!
+interface FastEthernet0/5
+!
+interface FastEthernet0/6
+!
+interface FastEthernet0/7
+!
+interface FastEthernet0/8
+!
+interface FastEthernet0/9
+!
+interface FastEthernet0/10
+!
+interface FastEthernet0/11
+!
+interface FastEthernet0/12
+!
+interface FastEthernet0/13
+!
+interface FastEthernet0/14
+!
+interface FastEthernet0/15
+!
+interface FastEthernet0/16
+!
+interface FastEthernet0/17
+!
+interface FastEthernet0/18
+!
+interface FastEthernet0/19
+!
+interface FastEthernet0/20
+!
+interface FastEthernet0/21
+!
+interface FastEthernet0/22
+!
+interface FastEthernet0/23
+!
+interface FastEthernet0/24
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ ip address 192.168.1.2 255.255.255.0
+!
+banner motd ^C
+*******************************
+*   AUTHORIZED ACCESS ONLY!   *
+*******************************^C
+!
+!
+!
+line con 0
+ password 7 0822455D0A16
+ logging synchronous
+ login
+!
+line vty 0 4
+ password 7 0822455D0A16
+ login
+ transport input telnet
+line vty 5 15
+ login
+!
+!
+!
+!
+end
+ 
+ 
+S1#
+```
+
 </details>
+</td>
+</tr>
+</table>
 
 ### Шаг 2. Протестируйте сквозное соединение, отправив эхо-запрос.
 1. В командной строке компьютера PC-A с помощью утилиты ping проверьте связь сначала с адресом PC-A.
