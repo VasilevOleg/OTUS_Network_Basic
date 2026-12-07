@@ -304,6 +304,9 @@ S1(config)#
 ```
 </blockquote>
     Для чего нужна команда <code>login</code>?
+<blockquote>
+Команда <code>login</code> включает проверку пароля при подключении к линии
+</blockquote>
   </li>
 </ol>
 
