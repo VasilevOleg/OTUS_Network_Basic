@@ -221,11 +221,55 @@ enable secret class
 banner motd #
 Unauthorized access is strictly prohibited. #
 ```
+<blockquote>
+Выполнено:
+
+```
+Switch#configure terminal
+Enter configuration commands, one per line. End with CNTL/Z.
+Switch(config)#no ip domain-lookup
+Switch(config)#hostname S1
+S1(config)#service password-encryption
+S1(config)#enable secret class
+S1(config)#banner motd #
+Enter TEXT message. End with the character '#'.
+*******************************
+*   AUTHORIZED ACCESS ONLY!   *
+*******************************#
+```
+</blockquote>
   </li>
+  
   <li>
     Назначьте IP-адрес интерфейсу SVI на коммутаторе. Благодаря этому вы получите возможность удаленного управления коммутатором.<br>
     Прежде чем вы сможете управлять коммутатором S1 удаленно с компьютера PC-A, коммутатору нужно назначить IP-адрес. Согласно конфигурации по умолчанию коммутатором можно управлять через VLAN 1.
-  </li><br>
+<blockquote>
+Выполнено:
+
+```
+S1#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+S1(config)#interface vlan 1
+S1(config-if)#ip address 192.168.1.2 255.255.255.0
+S1(config-if)#no shutdown
+
+S1(config-if)#
+%LINK-3-UPDOWN: Interface Vlan1, changed state to down
+
+%LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan1, changed state to up
+
+S1(config-if)#
+```
+Проверка:
+
+```
+S1#show ip interface brief
+Interface              IP-Address      OK? Method Status                Protocol 
+Vlan1                  192.168.1.2     YES manual up                    up
+```
+</blockquote> 
+  </li>
+  
   <li>
     Доступ через порт консоли также следует ограничить с помощью пароля. Используйте <code>cisco</code> в качестве пароля для входа в консоль в этом задании. Конфигурация по умолчанию разрешает все консольные подключения без пароля. Чтобы консольные сообщения не прерывали выполнение команд, используйте параметр <code>logging synchronous</code>.
 
