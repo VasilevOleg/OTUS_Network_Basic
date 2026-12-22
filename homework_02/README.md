@@ -148,3 +148,29 @@ S1#
 ```
 
 ## Часть 2. Изучение таблицы МАС-адресов коммутатора
+
+Введя команду `ipconfig /all` на PC-A и PC-B получаем физические адреса адаптера Ethernet:<br>
+MAC-адрес компьютера PC-A: `0001.6358.62B5`<br>
+MAC-адрес компьютера PC-B: `00D0.BCED.EC5D`
+
+Подключаемся к коммутаторам S1 и S2 через консоль и вводим команду `show interface F0/1` на каждом коммутаторе.<br>
+Видим статус обоих интерфейсов в состоянии: `FastEthernet0/1 is up, line protocol is up (connected)`<br>
+МАС-адрес коммутатора S1 Fast Ethernet 0/1: `00e0.a36d.de01 (bia 00e0.a36d.de01)`<br>
+МАС-адрес коммутатора S2 Fast Ethernet 0/1: `0001.c90a.8e01 (bia 0001.c90a.8e01)`
+
+Подключаемся к коммутатору S2, входим в привилегированный режим EXEC и вводим команду `show mac address-table`:
+```
+S2>enable
+Password: 
+S2#show mac address-table
+          Mac Address Table
+-------------------------------------------
+
+Vlan    Mac Address       Type        Ports
+----    -----------       --------    -----
+
+   1    00d0.bced.ec5d    DYNAMIC     Fa0/18
+   1    00e0.a36d.de01    DYNAMIC     Fa0/1
+S2#
+```
+
